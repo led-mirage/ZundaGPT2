@@ -223,7 +223,7 @@ Windowsの場合は、Windowsの検索窓で「環境変数を編集」で検索
 
 以下のリンクから ZundaGPT2.ZIP をダウンロードして、作成したフォルダに展開するのだ。
 
-https://github.com/led-mirage/ZundaGPT2/releases/tag/v1.42.1
+https://github.com/led-mirage/ZundaGPT2/releases/tag/v1.43.0
 
 #### 3. 実行
 
@@ -371,11 +371,11 @@ CSSを知らない人はなんのことかわからないかもしれないけ�
 
 VirusTotalでのチェック結果はこちらなのだ。
 
-- Windows版: [65個中2個のアンチウィルスエンジンで検出 :2026/10/25 v1.42.1](https://www.virustotal.com/gui/file/423b80973b2f01b79b68eace017d84cc8d5378021489228b8c08266b9bb3655d/detection)
-- Raspberry Pi版: [56個のアンチウィルスエンジンで検出なし :2026/10/25 v1.42.1](https://www.virustotal.com/gui/file/ac65a7451054f8ee96821d01b277e7bd398c1835ae14f6afaf07f7e73fc7ac1d/detection)
-- Linux版: [58個のアンチウィルスエンジンで検出なし :2026/10/25 v1.42.1](https://www.virustotal.com/gui/file/1992492438f313b5b599f74eefa8b3356c92dcb3051b42ada7c667e7b2da1f45/detection)
+- Windows版: [67個中1個のアンチウィルスエンジンで検出 :2026/12/12 v1.43.0](https://www.virustotal.com/gui/file/74d21fc8e66167347c5d362d184ea83417e0977c5eac70a8669d18966f8410cc/detection)
+- Raspberry Pi版: [59個のアンチウィルスエンジンで検出なし :2026/12/12 v1.43.0](https://www.virustotal.com/gui/file/99a6971d873a468675261e86795ca4ce268d0017646c5f77ef1d352c47450b4e/detection)
+- Linux版: [57個のアンチウィルスエンジンで検出なし :2026/12/12 v1.43.0](https://www.virustotal.com/gui/file/33e60563fec13c619f914f529b3170b586c2b18e340a87757c057810233f91d5/detection)
 
-<img src="doc/images/virustotal_1.42.1.png" width="600">
+<img src="doc/images/virustotal_1.43.0.png" width="600">
 
 ### ⚡ ご利用について
 
@@ -512,6 +512,21 @@ VirusTotalでのチェック結果はこちらなのだ。
 ## 💎 バージョン履歴
 
 バージョンアップの詳しい内容については [Zennの記事](https://zenn.dev/ledmirage/books/8ec854ef6b8e12) を見て欲しいのだ。
+
+### 1.43.0 (2026/12/12)
+
+- 長いユーザーメッセージを自動的に折りたたんで表示する機能を追加
+  - メッセージ右下のアイコンで展開・折りたたみが可能
+- プロンプトに添付した画像をチャットログへ保存し、過去ログでも表示できるようにした
+  - 最大辺320pxのサムネイルを表示し、クリックすると元の画像を拡大表示
+  - 画像のみのメッセージ送信に対応
+  - 画像付きメッセージの再回答時に、添付画像も再送信
+  - チャットログの削除時に、対応する添付画像も削除
+- 添付できる画像をPNG、JPEG、WebP形式に制限
+  - 1枚あたり最大10MB、合計50MB、最大10枚まで添付可能
+- API呼び出しに失敗した場合の動作を改善
+  - 失敗したユーザーメッセージをチャットログへ保存しないように変更
+  - 送信時には入力欄からプロンプトを消し、失敗時にはテキストと添付画像を復元
 
 ### 1.42.1 (2026/10/25)
 
